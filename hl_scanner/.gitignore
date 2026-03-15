@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+*.db
+*.parquet
+logs/
+.env
+data/

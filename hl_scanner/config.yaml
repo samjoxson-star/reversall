@@ -1,0 +1,18 @@
+scanner:
+  max_wallets_to_scan: 500
+  min_trades: 500
+  score_threshold: 70
+  batch_size: 50
+
+database:
+  path: data/database.db
+  parquet_path: data/parquet
+  wal_mode: true
+
+logging:
+  level: INFO
+  file: logs/scanner.log
+
+hyperliquid:
+  base_url: https://api.hyperliquid.xyz
+  network: mainnet
